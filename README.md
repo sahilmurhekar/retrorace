@@ -4,9 +4,9 @@ A fast, endless 3D traffic racer for Android, made with Godot 4 and GDScript.
 Dodge traffic, chain close calls, collect Retros and unlock new cars and maps.
 
 <p>
-  <img src="screenshots/menu.png" width="240" alt="Main menu">
-  <img src="screenshots/neon-city.png" width="240" alt="Racing through Neon City">
-  <img src="screenshots/green-pass.png" width="240" alt="Driving through Green Pass">
+  <img src="menu.png" width="240" alt="Main menu">
+  <img src="neon-city.png" width="240" alt="Racing through Neon City">
+  <img src="green-pass.png" width="240" alt="Driving through Green Pass">
 </p>
 
 ## Download
